@@ -5,4 +5,4 @@
 
 [Original Use-Case Diagram](https://raw.githubusercontent.com/Jportillo1/wtp/main/pics/use-case-1.png)
 
-[Improved Use-Case Diagram]()
+[Improved Use-Case Diagram](https://raw.githubusercontent.com/Jportillo1/wtp/main/pics/use-case-2.png)
