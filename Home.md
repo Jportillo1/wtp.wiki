@@ -7,4 +7,4 @@
 
 [Improved Use-Case Diagram](https://github.com/Jportillo1/wtp/wiki/Improved-Use-Case-Diagram)
 
-[Add Activity Sequence Diagram](https://raw.githubusercontent.com/Jportillo1/wtp/gh-pages/AddActivitySequenceDiagram.png)
+[Add Activity Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Add-Activity-Sequence-Diagram)
