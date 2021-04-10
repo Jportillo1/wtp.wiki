@@ -6,3 +6,5 @@
 [Original Use-Case Diagram](https://github.com/Jportillo1/wtp/wiki/Original-Use-Case-Diagram)
 
 [Improved Use-Case Diagram](https://github.com/Jportillo1/wtp/wiki/Improved-Use-Case-Diagram)
+
+[Add Activity Sequence Diagram](https://raw.githubusercontent.com/Jportillo1/wtp/gh-pages/AddActivitySequenceDiagram.png)
