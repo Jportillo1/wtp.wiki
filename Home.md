@@ -8,3 +8,5 @@
 [Improved Use-Case Diagram](https://github.com/Jportillo1/wtp/wiki/Improved-Use-Case-Diagram)
 
 [Add Activity Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Add-Activity-Sequence-Diagram)
+
+[User Info Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/User-Info-Sequence-Diagram)
