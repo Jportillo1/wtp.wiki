@@ -25,5 +25,7 @@
 
 [Suggestions Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Suggestions-Sequence-Diagram)
 
+[Tutorial Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Tutorial-Sequence-Diagram)
 
+[Update App Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Update-App-Sequence-Diagram)
 
