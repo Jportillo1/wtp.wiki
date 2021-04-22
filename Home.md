@@ -16,3 +16,9 @@
 [Choose Location-Variable Ranges Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Choose-Location-Variable-Ranges-Sequence-Diagram)
 
 [Register Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Register-Sequence-Diagram)
+
+[Reminders Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Reminders-Sequence-Diagram)
+
+[Share Activities Sequence Diagram](1)
+
+[Sign In-Out Sequence Diagram](2)
