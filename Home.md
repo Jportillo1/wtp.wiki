@@ -19,6 +19,6 @@
 
 [Reminders Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Reminders-Sequence-Diagram)
 
-[Share Activities Sequence Diagram](1)
+[Share Activities Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Share-Activities-Sequence-Diagram)
 
 [Sign In-Out Sequence Diagram](2)
