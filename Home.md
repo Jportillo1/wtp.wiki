@@ -21,4 +21,4 @@
 
 [Share Activities Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Share-Activities-Sequence-Diagram)
 
-[Sign In-Out Sequence Diagram](2)
+[Sign In-Out Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Sign-In-Out-Sequence-Diagram)
