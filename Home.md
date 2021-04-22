@@ -13,3 +13,4 @@
 
 [Choose Activity Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Choose-Activity-Sequence-Diagram)
 
+[Choose Location-Variable Ranges Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Choose-Location-Variable-Ranges-Sequence-Diagram)
