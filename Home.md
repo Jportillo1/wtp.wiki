@@ -10,3 +10,6 @@
 [Add Activity Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Add-Activity-Sequence-Diagram)
 
 [User Info Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/User-Info-Sequence-Diagram)
+
+[Choose Activity Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Choose-Activity-Sequence-Diagram)
+
