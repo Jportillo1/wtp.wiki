@@ -1,7 +1,7 @@
 # Functional Requirements
 | ID | Requirement | Priority | Comment |
 | --- | --- | --- | --- |
-|1|A user should be able to enter basic personal information | High | Include for #2 |
+|1|A user should be able to Register | High | None |
 |2|A user should be able to update personal info | Low | None |
 |3|A user should be able to choose activity | High | Desired Activities, Include for #3  |
 |4|A user should be able to choose ranges for weather variables for activity | High | Which variables apply for specific activity , Extends for #8 |
