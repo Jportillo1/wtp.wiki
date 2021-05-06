@@ -17,4 +17,4 @@
 |14|A user should be able to see Tutorial | High | TIPS of how to adjust the weather variables |
 |15|A user should be able to snooze new suggested activities | Med | Extends for #12 |
 |16|A user should be able to Sign In | Medium | None |
-|16|A user should be able to Sign Out | Medium | None |
+|17|A user should be able to Sign Out | Medium | None |
