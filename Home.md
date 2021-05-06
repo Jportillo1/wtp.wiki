@@ -3,9 +3,7 @@
 
 [Non-Functional Requirements Document](https://github.com/Jportillo1/wtp/wiki/Non-Functional-Requirements-Document)
 
-[Original Use-Case Diagram](https://github.com/Jportillo1/wtp/wiki/Original-Use-Case-Diagram)
-
-[Improved Use-Case Diagram](https://github.com/Jportillo1/wtp/wiki/Improved-Use-Case-Diagram)
+[Use-Case Diagram](https://github.com/Jportillo1/wtp/wiki/Improved-Use-Case-Diagram)
 
 [Add Activity Sequence Diagram](https://github.com/Jportillo1/wtp/wiki/Add-Activity-Sequence-Diagram)
 
