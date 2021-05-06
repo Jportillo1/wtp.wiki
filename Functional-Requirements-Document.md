@@ -3,7 +3,7 @@
 | --- | --- | --- | --- |
 |1|A user should be able to Register | High | None |
 |2|A user should be able to update personal info | Low | None |
-|3|A user should be able to choose activity | High | Desired Activities, Include for #3  |
+|3|A user should be able to choose activity | High | Desired Activities  |
 |4|A user should be able to choose ranges for weather variables for activity | High | Which variables apply for specific activity , Extends for #8 |
 |5|A user should be able to edit activities | High | Adjust activity variables, Include for #3  |
 |6|A user should be able to delete activities | High | Include for #3 |
@@ -14,6 +14,7 @@
 |11|A user should be able to share and sync activities with other users | Med | share activity variables with hyperlink |
 |12|A user should be able to turn on and off new suggested activities | Low | None |
 |13|A user should be able to update app | Low | None |
-|14|A user should be able to choose when it wants the activity reminders | Low | choose a time for reminders, Include for #10  |
-|15|A user should be able to see Tutorial | High | TIPS of how to adjust the weather variables |
-|16|A user should be able to snooze new suggested activities | Med | Extends for #12 |
+|14|A user should be able to see Tutorial | High | TIPS of how to adjust the weather variables |
+|15|A user should be able to snooze new suggested activities | Med | Extends for #12 |
+|16|A user should be able to Sign In | Medium | None |
+|16|A user should be able to Sign Out | Medium | None |
